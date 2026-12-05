@@ -1,0 +1,10 @@
+# external dependencies (installed separately, see README.md)
+external/
+
+# output of the experiments
+results/
+figures/
+
+# MATLAB
+*.asv
+*.autosave
